@@ -102,3 +102,7 @@ extension Site {
     }
 
 }
+
+struct SitesResponse: Decodable {
+    let stations: [Site]
+}

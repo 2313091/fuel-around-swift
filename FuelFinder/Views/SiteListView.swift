@@ -72,6 +72,13 @@ struct SiteListView: View {
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button {
+                        model.showFavourites.toggle()
+                    } label: {
+                        Image(systemName: model.showFavourites ? "star.fill" : "star").foregroundStyle(.yellow, .secondary)
+                    }
+                }
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button {
                         draftMaxDistanceMiles = model.maxDistanceMiles
                         draftSortByPrice = model.sortByPrice
                         showFilters = true
